@@ -1,6 +1,6 @@
 import numpy as np
 
-def fun(x=0.1):
+def fun(x=0.01):
     print(np.sqrt(x))
 
 
